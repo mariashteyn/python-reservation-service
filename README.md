@@ -87,7 +87,5 @@ ruff check .
 
 ## GitHub Actions
 
-Заполнить ссылками на реальные запуски в одном pull request перед сдачей:
-
-- Неуспешный запуск: ВСТАВИТЬ_ССЫЛКУ
-- Успешный запуск после исправления: ВСТАВИТЬ_ССЫЛКУ
+- [Неуспешный запуск](https://github.com/mariashteyn/python-reservation-service/actions/runs/51949145507)
+- [Успешный запуск после исправления](https://github.com/mariashteyn/python-reservation-service/actions/runs/51950075086)

@@ -167,3 +167,7 @@ def test_invalid_cancel_id(client):
     assert response.status_code == 422
     assert isinstance(response.json()["detail"], list)
     assert state(client) == before
+
+def test_ci_demo():
+    shop = Store({"A": 5})
+    assert shop.stock["A"] == 5
