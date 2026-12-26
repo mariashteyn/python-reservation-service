@@ -169,4 +169,5 @@ def test_invalid_cancel_id(client):
     assert state(client) == before
 
 def test_ci_demo():
-    assert 1 == 1
+    shop = Store({"A": 5})
+    assert shop.stock["A"] == 5
