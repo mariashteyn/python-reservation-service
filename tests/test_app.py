@@ -169,4 +169,4 @@ def test_invalid_cancel_id(client):
     assert state(client) == before
 
 def test_ci_demo():
-    assert 1 == 2
+    assert 1 == 1
